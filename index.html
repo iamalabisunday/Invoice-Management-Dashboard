@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice Management Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>Invoices</h1>
+      <p>Manage and track all your invoices</p>
+    </div>
+
+    <div class="container">
+      <!-- Sidebar with Filters -->
+      <aside class="sidebar">
+        <!-- Status Filter -->
+        <div class="sidebar-section">
+          <div class="sidebar-title">Status</div>
+          <div class="checkbox-group">
+            <label class="filter-label">
+              <input type="checkbox" checked />
+              <span>All Invoices</span>
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" />
+              <span>Paid</span>
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" />
+              <span>Pending</span>
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" />
+              <span>Overdue</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Date Range Filter -->
+        <div class="sidebar-section">
+          <div class="sidebar-title">Date Range</div>
+          <div class="filter-group">
+            <input type="date" class="date-input" placeholder="From" />
+            <input type="date" class="date-input" placeholder="To" />
+          </div>
+        </div>
+
+        <!-- Amount Range Filter -->
+        <div class="sidebar-section">
+          <div class="sidebar-title">Amount</div>
+          <div class="filter-group">
+            <input
+              type="number"
+              class="date-input"
+              placeholder="Min ($)"
+              min="0"
+            />
+            <input
+              type="number"
+              class="date-input"
+              placeholder="Max ($)"
+              min="0"
+            />
+          </div>
+        </div>
+
+        <!-- Client Filter -->
+        <div class="sidebar-section">
+          <div class="sidebar-title">Client</div>
+          <div class="checkbox-group">
+            <label class="filter-label">
+              <input type="checkbox" />
+              <span>Tech Corp Inc</span>
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" />
+              <span>Digital Solutions</span>
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" />
+              <span>Creative Agency</span>
+            </label>
+            <label class="filter-label">
+              <input type="checkbox" />
+              <span>StartUp Labs</span>
+            </label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Invoice List -->
+        <div class="invoice-list">
+          <div class="invoice-card active">
+            <div class="invoice-info">
+              <div class="invoice-header">
+                <div class="invoice-number">INV-2024-001</div>
+                <div class="invoice-amount">$4,250.00</div>
+              </div>
+              <div class="invoice-details">
+                <span>Tech Corp Inc</span>
+                <span>•</span>
+                <span>Due: Nov 15, 2024</span>
+              </div>
+            </div>
+            <span class="status-badge status-paid">Paid</span>
+          </div>
+
+          <div class="invoice-card">
+            <div class="invoice-info">
+              <div class="invoice-header">
+                <div class="invoice-number">INV-2024-002</div>
+                <div class="invoice-amount">$3,890.50</div>
+              </div>
+              <div class="invoice-details">
+                <span>Digital Solutions</span>
+                <span>•</span>
+                <span>Due: Nov 20, 2024</span>
+              </div>
+            </div>
+            <span class="status-badge status-pending">Pending</span>
+          </div>
+
+          <div class="invoice-card">
+            <div class="invoice-info">
+              <div class="invoice-header">
+                <div class="invoice-number">INV-2024-003</div>
+                <div class="invoice-amount">$2,145.75</div>
+              </div>
+              <div class="invoice-details">
+                <span>Creative Agency</span>
+                <span>•</span>
+                <span>Due: Oct 30, 2024</span>
+              </div>
+            </div>
+            <span class="status-badge status-overdue">Overdue</span>
+          </div>
+
+          <div class="invoice-card">
+            <div class="invoice-info">
+              <div class="invoice-header">
+                <div class="invoice-number">INV-2024-004</div>
+                <div class="invoice-amount">$5,620.00</div>
+              </div>
+              <div class="invoice-details">
+                <span>StartUp Labs</span>
+                <span>•</span>
+                <span>Due: Nov 25, 2024</span>
+              </div>
+            </div>
+            <span class="status-badge status-pending">Pending</span>
+          </div>
+
+          <div class="invoice-card">
+            <div class="invoice-info">
+              <div class="invoice-header">
+                <div class="invoice-number">INV-2024-005</div>
+                <div class="invoice-amount">$1,875.25</div>
+              </div>
+              <div class="invoice-details">
+                <span>Tech Corp Inc</span>
+                <span>•</span>
+                <span>Due: Oct 15, 2024</span>
+              </div>
+            </div>
+            <span class="status-badge status-overdue">Overdue</span>
+          </div>
+
+          <div class="invoice-card">
+            <div class="invoice-info">
+              <div class="invoice-header">
+                <div class="invoice-number">INV-2024-006</div>
+                <div class="invoice-amount">$3,450.00</div>
+              </div>
+              <div class="invoice-details">
+                <span>Digital Solutions</span>
+                <span>•</span>
+                <span>Due: Nov 10, 2024</span>
+              </div>
+            </div>
+            <span class="status-badge status-paid">Paid</span>
+          </div>
+        </div>
+
+        <!-- Preview Panel -->
+        <aside class="preview-panel">
+          <!-- Preview Content -->
+          <div class="preview-header">
+            <div class="preview-title">INV-2024-001</div>
+            <div class="preview-subtitle">Invoice Details</div>
+          </div>
+
+          <div class="preview-section">
+            <div class="preview-section-title">Client Information</div>
+            <div class="preview-row">
+              <span class="preview-label">Client:</span>
+              <span class="preview-value">Tech Corp Inc</span>
+            </div>
+            <div class="preview-row">
+              <span class="preview-label">Contact:</span>
+              <span class="preview-value">john@techcorp.com</span>
+            </div>
+            <div class="preview-row">
+              <span class="preview-label">Phone:</span>
+              <span class="preview-value">(555) 123-4567</span>
+            </div>
+          </div>
+
+          <div class="preview-section">
+            <div class="preview-section-title">Billing Details</div>
+            <div class="preview-row">
+              <span class="preview-label">Issued:</span>
+              <span class="preview-value">Nov 1, 2024</span>
+            </div>
+            <div class="preview-row">
+              <span class="preview-label">Due Date:</span>
+              <span class="preview-value">Nov 15, 2024</span>
+            </div>
+            <div class="preview-row">
+              <span class="preview-label">Invoice #:</span>
+              <span class="preview-value">INV-2024-001</span>
+            </div>
+          </div>
+
+          <div class="preview-section">
+            <div class="preview-section-title">Line Items</div>
+            <div class="preview-row">
+              <span class="preview-label">Web Development</span>
+              <span class="preview-value">$2,500.00</span>
+            </div>
+            <div class="preview-row">
+              <span class="preview-label">UI/UX Design</span>
+              <span class="preview-value">$1,200.00</span>
+            </div>
+            <div class="preview-row">
+              <span class="preview-label">Support & Hosting</span>
+              <span class="preview-value">$550.00</span>
+            </div>
+          </div>
+
+          <div class="preview-total">
+            <span class="preview-total-label">Total Amount</span>
+            <span class="preview-total-amount">$4,250.00</span>
+          </div>
+
+          <div class="preview-section">
+            <div class="preview-section-title">Status</div>
+            <span
+              class="status-badge status-paid"
+              style="width: 100%; text-align: center"
+              >Paid on Nov 12, 2024</span
+            >
+          </div>
+
+          <div class="action-buttons">
+            <button class="btn">Edit</button>
+            <button class="btn btn-primary">Download PDF</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
